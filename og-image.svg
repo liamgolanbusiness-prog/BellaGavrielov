@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8F1EA"/>
+      <stop offset="1" stop-color="#E8B4A6"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#C9A961" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#7B2D26" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="text-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2A1810"/>
+      <stop offset="1" stop-color="#7B2D26"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="900" cy="315" r="380" fill="url(#orb)"/>
+  <circle cx="900" cy="315" r="220" fill="none" stroke="#7B2D26" stroke-width="1" opacity="0.3"/>
+  <circle cx="900" cy="315" r="160" fill="none" stroke="#C9A961" stroke-width="1" opacity="0.4"/>
+  <text x="80" y="280" font-family="Frank Ruhl Libre, serif" font-size="80" font-weight="500" fill="url(#text-grad)" direction="rtl">בלה גבריאלוב</text>
+  <text x="80" y="350" font-family="Frank Ruhl Libre, serif" font-style="italic" font-size="42" font-weight="400" fill="#7B2D26" direction="rtl">קוסמטיקה · הסרת שיער · מיקרופיגמנטציה</text>
+  <text x="80" y="540" font-family="Cormorant Garamond, serif" font-style="italic" font-size="28" fill="#5A1F1A" letter-spacing="2">A Private Cosmetic Studio · Israel</text>
+  <line x1="80" y1="570" x2="240" y2="570" stroke="#7B2D26" stroke-width="1.5"/>
+</svg>
